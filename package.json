@@ -12,7 +12,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Rob--/memoryjs.git"
+    "url": "git+https://github.com/EdisonP-07/memoryjs"
   },
   "keywords": [
     "memory",
@@ -21,13 +21,13 @@
     "management",
     "addon"
   ],
-  "author": "Rob--",
+  "author": "Coust",
   "license": "MIT",
   "gypfile": true,
   "bugs": {
-    "url": "https://github.com/Rob--/memoryjs/issues"
+    "url": "https://github.com/EdisonP-07/memoryjs/issues"
   },
-  "homepage": "https://github.com/Rob--/memoryjs#readme",
+  "homepage": "https://github.com/EdisonP-07/memoryjs#readme",
   "dependencies": {
     "bindings": "^1.5.0",
     "concentrate": "^0.2.3",
